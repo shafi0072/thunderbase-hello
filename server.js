@@ -28,7 +28,7 @@ createServer(async (req, res) => {
   res.end(`<!doctype html><meta name="viewport" content="width=device-width"><title>thunderbase-hello</title>
 <body style="font:16px system-ui;background:#0a0a0a;color:#ededed;max-width:640px;margin:60px auto;padding:0 20px">
 <h1>${s.greeting === "(GREETING is not set)" ? "Hello from thunderbase" : s.greeting.replace(/[<>&]/g, "")}</h1>
-<p>Deployed from Git. Commit <code>${s.commit.slice(0, 7)}</code>.</p>
+<p>Second version. Deployed from Git. Commit <code>${s.commit.slice(0, 7)}</code>.</p>
 <p>Database: ${s.database.ok ? `connected to <code>${s.database.name}</code>, ${s.database.tables} tables` : "not connected"}</p>
 <p><a style="color:#fdb602" href="/status.json">status.json</a></p></body>`);
 }).listen(port, "0.0.0.0", () => console.log(`listening on ${port}`));
